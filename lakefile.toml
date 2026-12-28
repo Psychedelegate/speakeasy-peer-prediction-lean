@@ -1,0 +1,16 @@
+name = "speakeasy-peer-prediction-lean"
+version = "0.1.0"
+keywords = ["math", "ai-safety", "ai-alignment", "peer-prediction", "auditing"]
+defaultTargets = ["Speakeasy"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Speakeasy"
